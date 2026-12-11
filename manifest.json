@@ -1,0 +1,17 @@
+{
+  "display_information": {
+    "name": "Emacs Slack MCP"
+  },
+  "oauth_config": {
+    "redirect_urls": [
+      "http://localhost:8765/slack/oauth/callback"
+    ],
+    "scopes": {
+      "user": [
+        "channels:history",
+        "chat:write"
+      ]
+    },
+    "pkce_enabled": true
+  }
+}
